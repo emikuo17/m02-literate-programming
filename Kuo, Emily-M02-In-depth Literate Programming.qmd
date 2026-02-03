@@ -1,0 +1,229 @@
+---
+title: "M02-In-depth Literate Programming"
+author: "Emily Kuo"
+date: "`r Sys.Date()`"
+format: 
+  html: 
+    toc: true
+    toc-depth: 2
+    toc-expand: 2
+    number-sections: false
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# Essay 1
+
+> Summarize the instructor's lecture about Quarto that you found impressive.
+
+Dr. Jung’s lecture, along with the demonstrations from Ceren and Jarrod, helped me realize how powerful yet surprisingly simple Quarto becomes once you actually start using it. Before this class, I honestly thought Quarto was just another notebook tool, something similar to R Markdown. After going through the lecture and the video, my perspective completely changed. I finally understood how Quarto allows text, code, outputs, and styling to live together in one clean and organized place.
+
+Looking at the Quarto documentation made everything even clearer. Also the features like tables, citations, cross-references, footnotes, callout blocks, code folding, code tools, theming, and publishing helped me understand why programmers and analysts rely on Quarto so much. 
+
+One part that impressed me the most was how Quarto keeps everything neat and professional. Quarto holds everything together in one polished document. It feels like it was designed for students, researchers, and data analysts all at once.
+
+I also enjoyed learning how HTML plays such a big role in shaping the entire document. Small changes in HTML options can transform the layout, colors, fonts, and overall appearance. Even the way code chunks can display different colors or styles makes the final output look more intentional and visually appealing.
+
+# Essay 2
+
+> Do you see yourself using Quarto every day for your job or studies, such as taking notes in class or preparing a presentation?
+
+::: callout-note
+## More eye-catching effects will be introduced in later modules.
+:::
+
+I can see myself using Quarto pretty often in both school and work. After learning how it works, it feels like something I would naturally use when I need to stay organized. I like that I can use it to build a simple page about myself or even put together something I can show a future boss or team. It is nice that it keeps everything clean and easy to follow, especially when I add things like callout notes or little highlights. I also think it will help me a lot with class notes because the structure makes everything easier to review later. The more I use it and learn it the more I realize it can replace a lot of different apps.
+
+# Essay 3
+
+> Summarize the Posit video on Quarto's capabilities.
+
+The Posit video helped me understand how flexible Quarto really is. I liked seeing how it can create HTML reports, slides, websites, and even books all from one system. It also showed how text, code, and results stay connected, which makes updates much easier. The different features like tables, cross references, and callouts made Quarto feel more creative than I expected.
+
+# Essay 4
+
+> Choose a previous class assignment in which you wrote a couple of pages. Copy it into Quarto and style it to make it nice.
+
+## 1. Introduction
+
+This section is based on my earlier written assignment for ODI Grips, where I explained my contributions to AO1 and outlined the theoretical foundations supporting the chatbot design. I chose this assignment because it contains clear sections, strong theory, and allows me to demonstrate Quarto formatting in an organized way.
+
+## 2. Styled Version of the Original Assignment
+
+### 2.1 Overview of My Contribution
+
+My main contributions focused on shaping the significance of our topic, leading the competitive analysis, and developing AO1 for the ODI customer chatbot. I explained why our project matters by showing how AI can make marketing insights more accurate and useful for understanding social media communication.
+
+I analyzed the grip industry, including market size, competitors such as Lizard Skins, and ODI’s brand position. These findings helped support our strategic framing. I also created AO1 by building the theoretical foundation and prompt structure for the chatbot, incorporating communication frameworks and tone guidelines. This work became the base that the later analytics objectives rely on.
+
+### 2.2 AO1: Chatbot Design and Rationale
+
+#### **Chatbot App – Development Through Prompt Engineering**
+
+Designing a customer chatbot requires more than simple instructions or product information. The chatbot must communicate in a way that feels natural, trustworthy, and helpful to riders with different levels of knowledge.
+
+::: callout-tip
+Well-established communication and service theories provide strong justification for why AO1’s structure and tone rules are designed the way they are.
+:::
+
+### 2.3 Supporting Theories for AO1
+
+#### **Cognitive Load Theory**
+
+This theory explains how people process information and why messages become overwhelming when too complex. Beginner riders may not understand phrases like compound stiffness or lock-on interface.
+
+Cognitive Load Theory recommends:
+
+-   Reducing unnecessary complexity
+
+-   Presenting information in short, digestible segments
+
+-   Adjusting depth based on user experience
+
+#### SERVQUAL Framework
+
+SERVQUAL contains five dimensions that map directly to chatbot behavior:
+
+| SERVQUAL Dimension | Chatbot Application |
+|------------------------------------|------------------------------------|
+| Reliability | Consistent product information |
+| Responsiveness | Clear answers without delay or filler |
+| Assurance | Confident, knowledgeable tone |
+| Empathy | Supportive language for concerns about pain, fit, or installation |
+| Tangibles | Professional formatting and clarity |
+
+#### Politeness Theory
+
+Customers may feel unsure about their skill level or grip choice. Politeness Theory focuses on maintaining social comfort and avoiding responses that threaten confidence. For AO1, this theory supports:
+
+-   Friendly and encouraging tone
+
+    Respectful and gentle phrasing
+
+-   Avoiding blunt or overly technical language for beginners
+
+#### Persona Theory and Segmentation
+
+AO1 identifies two personas:
+
+1.  Beginner riders
+
+2.  Experienced riders
+
+Segmentation ensures the chatbot tailors explanations appropriately. Beginners receive simple descriptions, while experienced riders receive more technical insights. Persona Theory supports using user language cues to adapt tone and depth.
+
+#### Prompt Engineering Framework
+
+Prompt design relies on best practices:
+
+-   Defining the chatbot’s role
+
+-   Setting behavioral rules
+
+-   Specifying tone
+
+-   Outlining structured output
+
+-   Limiting knowledge to curated ODI datasets
+
+### 2.4 Adequacy of Gathered Information
+
+The information gathered includes:
+
+-   ODI product descriptions
+
+-   Customer questions
+
+-   MTB terminology
+
+-   Sample conversations for both personas
+
+This dataset contains key product attributes such as:
+
+-   Diameter
+
+-   Damping
+
+-   Material
+
+-   Pattern
+
+-   Riding style
+
+### 2.5 Need for Additional Analysis
+
+Additional improvements could include:
+
+-   Rxpanded product data
+
+-   Categorized FAQs from ODI
+
+-   More sample customer queries
+
+-   Primary research with cyclists
+
+### 2.6 Affirmation of Analytics Objectives
+
+AO1 successfully addresses the business problem by developing a clear and dependable foundation for the chatbot.
+
+The techniques used include:
+
+-   Structured prompt engineering
+
+-   Persona-based communication
+
+-   Theory-guided tone design
+
+These methods ensure that responses remain accurate, understandable, and consistent. AO1 also prepares the system for evaluation in AO2 and improvement in AO5.
+
+### 2.7 Analytics Objective #1 Breakdown
+
+#### Method Used
+
+The primary method for AO1 is structured prompt engineering, supported by communication, psychology, and service frameworks.
+
+This includes:
+
+-   Defining the chatbot role
+
+-   Tone expectations
+
+-   Beginner and expert personas
+
+-   Clarification rules
+
+-   Grounding responses in ODI datasets
+
+-   Applying Cognitive Load Theory, SERVQUAL, Politeness Theory, Persona Theory, and prompt engineering frameworks
+
+#### Justification
+
+Prompt engineering is the best method for AO1 because the goal is to define core functions, not test or optimize performance.
+
+These theories justify:
+
+-   Simple explanations for beginners
+
+-   Empathetic, supportive tone
+
+-   Consistent service-aligned behavior
+
+-   Persona-specific communication
+
+-   Predictable and structured output
+
+#### Variables Used
+
+AO1 uses qualitative variables that guide chatbot behavior:
+
+-   **Rider personas**: beginner vs. experienced
+
+-   **Tone variables**: friendly, supportive, technical, confident
+
+-   **Product attributes:** diameter, thickness, damping, pattern, compound
+
+-   **Conversation variables:** intent, question type, terminology cues
