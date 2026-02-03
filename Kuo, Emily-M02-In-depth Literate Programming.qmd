@@ -89,7 +89,7 @@ Cognitive Load Theory recommends:
 SERVQUAL contains five dimensions that map directly to chatbot behavior:
 
 | SERVQUAL Dimension | Chatbot Application |
-|------------------------------------|------------------------------------|
+|----|----|
 | Reliability | Consistent product information |
 | Responsiveness | Clear answers without delay or filler |
 | Assurance | Confident, knowledgeable tone |
